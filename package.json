@@ -1,0 +1,32 @@
+{
+  "name": "sqlcheck",
+  "version": "0.1.0",
+  "description": "Audit code for SQL injection patterns: string-built queries, f-string SQL, exec/eval of SQL, missing parameterization",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "sqlcheck": "bin/sqlcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "sql",
+    "injection",
+    "security",
+    "audit",
+    "sqli",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
